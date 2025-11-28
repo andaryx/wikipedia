@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>obec Kecerovce</title>
+  <link rel="stylesheet" href="./index.html.html">
+  <link rel="stylesheet" href="/css/app.css">
+  <style>
+
+    a {
+        color: rgb(124 172 248);
+        font-weight: bold;
+        font-family: sans-serif;
+        transition: color 0.8s;
+    }
+
+     /* Efekt pri prejdení myšou cez celý section */
+      section:hover {
+        box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.45); /* zelený svietiaci tieň */
+        transform: scale(1.07); /* jemné zväčšenie celej bubliny */
+      }
+
+      /* Efekt iba pre obrázok */
+      img:hover {
+        transition: all 1.5s cubic-bezier(0.4,0,0.2,1); /* plynulá animácia */
+        box-shadow: 0 0 32px 0 rgba(94, 128, 123, 0.95); /* použitie farby z palety #4b615e */
+      }
+
+    section {
+          color: rgb(0, 0, 0);
+          background-color: #3434347d;   /* farba vnútra bubliny */
+          border: 2px solid rgb(0, 0, 0);   /* okraj */
+          border-radius: 17px;       /* zaoblenie rohov */
+          margin: 20px;              /* odstup od okolia */
+          padding: 15px;             /* vnútorný priestor pre text */
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* tieň pre efekt */
+          transition: box-shadow 1.5s cubic-bezier(0.4,0,0.2,1), transform 1.5s cubic-bezier(0.4,0,0.2,1);
+      }
+
+    b {
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        
+    }
+
+    section {
+        margin-bottom: 20px;
+    }
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #363636;
+        color: #b8b6b4;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: rgb(43, 42, 42);
+      border-bottom: 1px solid rgb(82, 82, 82);
+      position: sticky;
+      top: 0;
+    }
+
+    #search {
+      padding: 8px;
+      width: 200px;
+      font-size: 16px;
+      border-radius: 100px
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .container {
+      display: flex;
+      padding: 30px;
+      gap: 30px;
+    }
+
+    .text {
+      flex: 2;
+    }
+
+    .images {
+      flex: 1;
+    }
+
+    .images img {
+      width: 100%;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 30px;
+      transition: all 1.5s cubic-bezier(0.4,0,0.2,1); /* Plynulá animácia pri zmene */
+       cursor: pointer; /* Ukazuje, že obrázok je klikateľný */
+    }
+
+
+     /* Efekt pri prejdení myšou */
+        img:hover {
+            transform: scale(1.09); /* Mierne zväčšenie */
+            box-shadow: 0 0 32px 0 rgba(94, 128, 123, 0.95); /* Svetlý tieň */
+        }
+
+           /* Efekt po kliknutí - zelený rámik */
+        img.active {
+            border: 3px solid #4e4e4e; /* Svetlo zelený rámik */
+            box-shadow: 0 0 40px 0 rgba(110, 110, 110, 0.85); /* Zelený tieň */
+            transition: border 1.2s, box-shadow 1.2s;
+        }
+
+
+    h1 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <input type="text" id="search" placeholder="search" />
+    <div class="title"><a href="./index.html.html">Wikipedia</a></div>
+  </header>
+
+  <!-- Main content container for Kecerovce page -->
+  <div class="container">
+    <div class="text">
+       
+      
+        <h1>
+            <strong>
+                <i>
+                    Kecerovce
+                </i>
+            </strong>
+        </h1>
+
+     <section>
+        <p>
+        Obec Kecerovce sa nachádza na <b>východe Košickej kotliny</b>, v doline Olšavy. 
+        Pod súčasným názvom vystupuje od roku 1975, kedy došlo k zlúčeniu obcí Kecerovské Kostoľany a Kecerovské
+        Pekľany. Prvá písomná zmienka o Kecerovských Kostoľanoch, ktorá pochádza z roku 1229 a je určujúcou i pre súčasnú obec. <b>Kostoľany patrili k najstarším Abovským dedinám, v 16. storočí sa vyvíjali ako mestečko s trhovým právom.</b>
+       </p> 
+     </section>
+
+      <section>
+        <p>
+         Popri poľnohospodárstve sa darilo i remeslám a obchodu. V súčasnosti žije v obci takmer <b>3580 obyvateľov</b>. Hlavnou dominantou Keceroviec je rímskokatolícky Kostol 
+         sv. Ladislava. <b>Kostol pochádza z roku 1628, prešiel však významnou prestavbou</b>. <b>Kaplnka pochádza takisto zo 17. storočia</b>. Kecerovce sú bohaté i na svetské pamiatky pripomínajúce obdobie šľachty. <b>Zachovali sa tu dva kaštiele. Neskorogotický kaštieľ z konca 15. storočia patril rodine Kecerovcov</b>. Renesančný kaštieľ zo 16.
+         storočia si vyžaduje rekonštrukciu. V jeho blízkosti stojí socha sv. Ladislava.  Zachovali sa tu pôvodné dobové domy, kúrie, okraje ciest zdobia prícestné kríže. Novodobú architektúru v obci zastupuje zvonica v časti Kostoľany, budova zdravotného strediska ako aj viaceré polyfunkčné budovy pochádzajúce z druhej polovice 20. storočia. V obci funguje základná i materská škola. V katastri obce bol s 
+         finančnou podporou Európskej únie vybudovaný nový vodojem ako aj čistička odpadových vôd.
+       </p>
+      </section>
+
+    <section>
+      <p>
+        V obci sú dobré možnosti kultúrneho a športového vyžiťia. Pevádzkovaním komunitného centra a výstavbou sociálnych nájomných bytov. V katastri obce <b>sa nachádza menšie letisko slúžiace prevažne 
+        poľnohospodárom.</b> K najvýznamnejším podnikateľským subjektom v Kecerovciach patrí firma <b> <a href="https://tatrakon.sk/">Tatrakon.</a></b>
+        Z pohľadu cestovného ruchu vyniká oblasť turistiky a cykloturistiky.
+      </p>
+      </section>
+
+
+
+
+
+
+    </div>
+
+    <div class="images">
+        <a href="https://www.google.com/maps/place/044+47+Kecerovce/@48.8255279,21.3610578,12.5z/data=!4m6!3m5!1s0x473edd2d676900e5:0x400f7d1c6974690!8m2!3d48.8255148!4d21.4141217!16zL20vMGd4cXY0?authuser=0&entry=ttu&g_ep=EgoyMDI1MDYzMC4wIKXMDSoASAFQAw%3D%3D">
+      <img src="https://data.oma.sk/img/oblasti/kecerovce.oma.sk-autoatlas.jpg" alt="eror 404">
+        </a>
+
+        <a href="https://www.obeckecerovce.sk/">
+      <img src="https://static-images.zoznam.sk/image/fetch/q_92,w_1200,h_630,c_fill/h_108,g_north_east,x_0,y_30,l_topky_watermark/https://img.topky.sk/900px/3244471.jpg" alt="eror 404">
+        </a>
+    </div>
+  </div>
+
+  <script>
+    const searchInput =document.getElementById("search");
+    searchInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        const query = searchInput.value.trim().toLowerCase();
+        if (query) {
+          window.location.href = query + ".html";
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
