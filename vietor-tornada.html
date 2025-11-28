@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tornáda a vietor – Wikipedia</title>
+  <link rel="stylesheet" href="./index.html.html">
+  <style>
+    a {
+      color: rgb(124 172 248);
+      font-weight: bold;
+      font-family: sans-serif;
+    }
+    b {
+      color: rgb(32, 31, 31);
+      font-weight: bold;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #363636;
+      color: #b8b6b4;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: rgb(43, 42, 42);
+      border-bottom: 1px solid rgb(82, 82, 82);
+      position: sticky;
+      top: 0;
+    }
+    #search {
+      padding: 8px;
+      width: 200px;
+      font-size: 16px;
+      border-radius: 100px;
+    }
+    .title {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .container {
+      display: flex;
+      padding: 30px;
+      gap: 30px;
+    }
+    .text {
+      flex: 2;
+    }
+    .images {
+      flex: 1;
+    }
+    .images img {
+      width: 100%;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 30px;
+       transition: all 0.6s ease; /* Plynulá animácia pri zmene */
+       cursor: pointer; /* Ukazuje, že obrázok je klikateľný */
+    }
+
+        /* Efekt pri prejdení myšou cez celý section */
+      section:hover {
+        box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.45); /* zelený svietiaci tieň */
+        transform: scale(1.07); /* jemné zväčšenie celej bubliny */
+      }
+
+      /* Efekt iba pre obrázok */
+      img:hover {
+        transition: all 1.5s cubic-bezier(0.4,0,0.2,1); /* plynulá animácia */
+        box-shadow: 0 0 32px 0 rgba(94, 128, 123, 0.95); /* použitie farby z palety #4b615e */
+      }
+
+    section {
+          color: rgb(0, 0, 0);
+          background-color: #3434347d;   /* farba vnútra bubliny */
+          border: 2px solid rgb(0, 0, 0);   /* okraj */
+          border-radius: 17px;       /* zaoblenie rohov */
+          margin: 20px;              /* odstup od okolia */
+          padding: 15px;             /* vnútorný priestor pre text */
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* tieň pre efekt */
+          transition: box-shadow 1.5s cubic-bezier(0.4,0,0.2,1), transform 1.5s cubic-bezier(0.4,0,0.2,1);
+      }
+
+    h1 {
+      margin-top: 0;
+      color: #d0d0d0;
+    }
+    h2 {
+      color: #d0d0d0;
+      margin-top: 1.5em;
+    }
+    h3 {
+        color: #d0d0d0;
+    } 
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 0.5em 0;
+    }
+    th, td {
+      border: 1px solid #555;
+      padding: 6px;
+      text-align: center;
+      color: #ddd;
+    }
+    th {
+      background: #444;
+    }
+    ul {
+      margin-left: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <input type="text" id="search" placeholder="search" />
+    <div class="title"><a href="./index.html.html">Wikipedia</a></div>
+  </header>
+
+  <div class="container">
+    <div class="text">
+      <h1>Tornáda a vietor</h1>
+
+      <h2>Čo je vietor a ako funguje</h2>
+      <p>Vietor je pohyb vzduchu spôsobený rozdielmi atmosférického tlaku medzi dvoma oblasťami. Vzduch sa vždy pohybuje z oblasti vyššieho tlaku do oblasti nižšieho tlaku. Veľkosť rozdielu tlakov (tzv. tlaková gradienta) a Coriolisova sila určujú smer a rýchlosť vetra.</p>
+      <ul>
+        <li><b>Tlaková gradienta</b>: čím je väčší rozdiel, tým silnejší vietor.</li>
+        <li><b>Frikcia o zemský povrch</b>: spomaľuje vietor pri zemi, mení jeho smer.</li>
+        <li><b>Coriolisova sila</b>: odchyľuje prúdenie vzduchu na severnej pologuli doprava, na južnej doľava.</li>
+      </ul>
+
+      <h1>
+        čo je to beufortová jednotka
+      </h1>
+
+      <p>
+        Beaufortova jednotka (správne „Beaufortova stupnica“) je empirická stupnica na meranie 
+        rýchlosti vetra, ktorú v roku 1806 navrhol britský admirál Sir Francis Beaufort. Stupnica
+        pôvodne určila len opisné kategórie vetra podľa jeho účinkov na plachty lodí, neskôr (v 19. storočí) 
+        sa ku každej kategórii priradili približné rýchlosti vetra v uzloch či kilometroch za hodinu. Dnes má 
+        stupnica rozsah od 0 (bezvetrie) až po 12 (hurikánové vetry).
+      </p>
+
+      <p>
+        Sir Francis Beaufort (1774 – 1857) bol írsky moreplavec a hydrográf v službách Kráľovského námorníctva
+        Veľkej Británie. Ako námorný dôstojník prešiel mnohé plavby po svete a venoval sa tiež kartografii a meraniu
+        moorinských prúdov. Práve z jeho zkušeností s plachtovými loďami vyplývala potreba objektívneho spôsobu posúdenia
+        vetra, vďaka čomu dnes poznáme jeho meno spojené so stupnicou, ktorá sa používa nielen v námorníctve, ale aj v meteorológii.
+      </p>
+
+      <h2>Beaufortova stupnica</h2>
+      <table>
+        <tr><th>Stupeň</th><th>Popis</th><th>Rýchlosť (km/h)</th></tr>
+        <tr><td>0</td><td>Bezvetrie</td><td>&lt;1</td></tr>
+        <tr><td>1</td><td>Slabý vánec</td><td>1–5</td></tr>
+        <tr><td>2</td><td>Ľahký vánok</td><td>6–11</td></tr>
+        <tr><td>3</td><td>Jemný vánok</td><td>12–19</td></tr>
+        <tr><td>4</td><td>Stredne silný vánok</td><td>20–28</td></tr>
+        <tr><td>5</td><td>Čerstvý vietor</td><td>29–38</td></tr>
+        <tr><td>6</td><td>Silný vietor</td><td>39–49</td></tr>
+        <tr><td>7</td><td>Veľmi silný vietor</td><td>50–61</td></tr>
+        <tr><td>8</td><td>Víchrica</td><td>62–74</td></tr>
+        <tr><td>9</td><td>Silná víchrica</td><td>75–88</td></tr>
+        <tr><td>10</td><td>Orkánový vietor</td><td>89–102</td></tr>
+        <tr><td>11</td><td>Silný orkán</td><td>103–117</td></tr>
+        <tr><td>12</td><td>Hurikánové vetry</td><td>>117</td></tr>
+      </table>
+
+      <h2>Ako vznikajú tornáda</h2>
+
+      <p>
+           Tornádo je extrémne vírivý stĺp vzduchu spájajúci základ búrkového oblaku so 
+           zemským povrchom. Jeho vznik prebieha v niekoľkých zložitých fázach:
+      </p>
+
+      <p>
+           <h3>
+                Vzdušná nestabilita
+           </h3>
+
+           <ul>
+                <li>Zohrievané vlhké vzduchové hmoty pri zemi vystupujú nahor, pretože sú ľahšie než okolný vzduch.</li>
+                <li>Nad nimi leží chladnejší, hustejší vzduch, čo vytvára silný vertikálny teplotný gradient (teplota klesá rýchlejšie s výškou).</li>
+                <li>Táto nestabilita podporuje tvorbu prudkých stúpavých prúdov (updraftov).</li>
+           </ul>
+      </p>
+
+      <p>
+          <h3>
+            Existencia vlhkosti
+          </h3>
+
+          <ul>
+                <li>Potrebná je dostatočná vlhkosť pri zemi (relatívna vlhkosť ≥ 60 %).</li>
+                <li>Vlhký vzduch pri stúpaní ochladzuje kondenzáciou vodnej pary a vytvára búrkový oblak (cumulonimbus).</li>
+          </ul>
+      </p>
+
+      <p>
+            <h3>
+                Zložité veterné strihy („wind shear“)
+            </h3>
+
+            <ul>
+                <li>Zmena rýchlosti alebo smeru vetra s výškou.</li>
+                <li>Napríklad pri zemi vietor fúka slabšie od juhu, vo výške fúka silnejšie od západu</li>
+                <li>Toto horizontálne rotujúce vrstvenie vzduchu sa pri vstupe do stúpavého prúdu nakláňa do zvislej osi a vytvára rotujúci valec vzduchu (mezocyklónu).</li>
+            </ul>
+      </p>
+
+      <p>
+            <h3>
+                Tvorba mezocyklóny (rotujúca búrka)
+            </h3>
+
+            <ul>
+                <li>Sústredený, dlhotrvajúci stúpavý prúd s vnútornou rotáciou (mesocyklóna) udrží vertikálne rotujúci stĺp vzduchu.</li>
+                <li>Práve mezocyklóna je motorom silných supercielových búrok, z ktorých sa najčastejšie rodia tornáda.</li>
+            </ul>
+      </p>
+
+      <p>
+         <h3>
+                Zhutnenie a zvislé stiahnutie rotácie
+         </h3>
+
+           <ul>
+                <li>Nad búrkovým základom sa vytvorí viditeľný lievik (tzv. funnel cloud) – kondenzovaná para obklopujúca rotujúci vzduch.</li>
+                <li>Keď sa tento lievik „stiahne“ (zúži) a dosiahne povrch, rýchlosť rotácie vzduchu prudko vzrastie (zákon zachovania momentu hybnosti).</li>
+                <li>Keď sa tento lievik „stiahne“ (zúži) a dosiahne povrch, rýchlosť rotácie vzduchu prudko vzrastie (zákon zachovania momentu hybnosti).</li>
+           </ul>
+      </p>
+
+
+      <section>
+      <p>
+         <h3>
+                Udržanie tornáda
+         </h3>
+
+         <ul>
+               <li>Tornádo žije, kým je napájané silným stúpavým prúdom z mezocyklóny.</li>
+               <li>Interakcie so spodnými prúdmi (rear‑flank downdraft) môžu rotáciu oslabiť a viesť k zániku lievika.</li>
+         </ul>
+      </p>
+      </section>
+
+      <section>
+      <p>
+            <h3>
+                 Faktory posilňujúce tornádo
+            </h3>
+
+            <ul>
+                <li>Veľká teplotná kontrast (teplý vzduch pri zemi, studený vo výške).</li>
+                <li>Vysoká úroveň nízkoúrovňového strihu vetra (> 20 m/s zmena rýchlosti medzi 0–1 km výšky).</li>
+                <li>Doplnkové zrážkové prúdy, ktoré môžu pomôcť „zakryť“ spodnú časť mezocyklóny a zlepšiť stabilitu rotujúceho jadra.</li>
+            </ul>
+      </p>
+      </section>
+
+      <section>
+      <p>
+            <h3>
+                    Dôsledky na povrchu
+            </h3>
+
+            <ul>
+                <li>Pri kontakte s povrchom sa v okolí tvorí hlboký podtlak, ktorý dokáže vytrhať korene stromov, zvracať vozidlá a rozbíjať stavby.</li>
+                <li>Tornádo sa pohybuje rýchlosťou 20–70 km/h smerom, ktorým sa pohybuje búrka.</li>
+            </ul>
+      </p>
+
+      <p>
+        Zhrnutie: Tornáda vznikajú v supercelárnych búrkach, kde sa vďaka veternému strihu a silným stúpavým
+        prúdom vytvorí rotujúca mezocyklóna. Kondenzovaný lievik sa pri kontakte so zemou zúži a zrýchli, čím sa
+        zformuje tornádo. Jeho sila závisí od intenzity rotácie, šírky lievika a podmienok, ktoré ho napájajú.
+      </p>
+
+      <ul>  
+        <li><b>Supercelárna búrka</b>: silný búrkový oblak so stabilnou rotujúcou časťou (mesocyklóna).</li>
+        <li><b>Vertikálne prúdenie vzduchu</b>: kombinácia stúpavých (teplých, vlhkých) a klesavých (studených, suchých) prúdov.</li>
+        <li><b>Horizontálna rotácia</b>: rotujúci prúd sa nakloní do zvislej osi.</li>
+        <li><b>Kontakt so zemou</b>: ak rotujúci lievik dosiahne povrch, vytvorí tornádo.</li>
+      </ul>
+    </section>
+
+      <section>
+      <h2>Stupne tornád (Fujita stupnica)</h2>
+      <table>
+        <tr><th>Stupeň</th><th>Rýchlosť vetra (km/h)</th><th>Škody</th></tr>
+        <tr><td>F0</td><td>60–117</td><td>Ľahké poškodenie, zlomené vetvy</td></tr>
+        <tr><td>F1</td><td>117–180</td><td>Stredné škody, poškodené strechy</td></tr>
+        <tr><td>F2</td><td>181–253</td><td>Veľké škody na domoch</td></tr>
+        <tr><td>F3</td><td>254–332</td><td>Veľké zničenie, vysadené stromy</td></tr>
+        <tr><td>F4</td><td>333–419</td><td>Katastrofálne škody, zborené budovy</td></tr>
+        <tr><td>F5</td><td>≥ 420</td><td>Úplné zničenie, odtrhnuté základy</td></tr>
+      </table>
+       </section>
+
+        <section>
+        <p>
+            Ak vás zaujímajú tornáda odporúčam youtune kanál <a href="https://www.youtube.com/@PecosHank">Pecos Hank</a> 
+        </p>
+        </section>
+
+
+        <section><h2>Ako sa chrániť pred tornádom?</h2>
+          <ul>
+            <li><b>Včasné varovanie</b>: sledujte meteorologické výstrahy.</li>
+            <li><b>Úkryt</b>: hľadajte pevný priestor bez okien (sklep, schodisko).</li>
+            <li><b>Ochrana hlavy</b>: použite prilbu alebo matrac.</li>
+            <li><b>Mobilita</b>: v aute radšej vyhľadajte prístrešok, nevystupujte na otvorené priestranstvo.</li>
+            <li><b>Plán</b>: majte núdzový batoh s vodou, batériami a lekárničkou.</li>
+          </ul>
+       </section>
+      
+    </div>
+
+    <div class="images">
+      <a href="https://www.youtube.com/watch?v=AI5HpsVG-G4">
+        <img src="https://www.weather.gov/images/safety/Tab1_TornadoPhoto.jpg" alt="tornádo"></a>
+
+      <a href="https://d15-a.sdn.cz/d_15/c_img_QP_t/aeMFtV.jpeg?fl=cro,0,70,1280,720%7Cres,1200,,1%7Cjpg,80,,1">
+        <img src="https://d15-a.sdn.cz/d_15/c_img_QP_t/aeMFtV.jpeg?fl=cro,0,70,1280,720%7Cres,1200,,1%7Cjpg,80,,1" alt="eror 404"></a>
+
+         <a href="https://en.wikipedia.org/wiki/Francis_Beaufort">
+        <img src="https://www.rmets.org/sites/default/files/2018-07/francis-beaufort-image.jpg" alt="eror 404"></a>
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById("search");
+    searchInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        const query = searchInput.value.trim().toLowerCase();
+        if (query) {
+          window.location.href = query + ".html";
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
