@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+
+
+        <form>
+           <input type="text" id="search" placeholder="Hľadaj článok...">
+        </form>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipédia</title>
+
+    
+    <style>
+        body{
+           background: rgb(43, 42, 42);
+            color: rgb(82, 82, 82);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+
+
+
+            h1  { 
+               font-size: 100px
+               
+            } 
+
+        
+           input {
+               color: rgb(0, 0, 0);
+              font-weight: bold;
+
+                border: none;
+                border-top: 1px solid rgb(55, 65, 81);
+                border-left: 1px solid rgb(55, 65, 81);
+
+                background: rgba(255, 255, 255, 0,4);
+                border-radius: 0.375rem;
+
+
+                margin-left: auto;
+                margin-right: auto;
+                width: 300px;       /* šírka */
+                height: 40px;       /* výška */
+                font-size: 18px;    /* veľkosť písma */
+                padding: 10px;      /* vnútorný okraj */
+                border-radius: 100px; /* zaoblenie rohov */
+                font-size: 20px;   /* veľkosť písma */
+                color: #3f3e3d  /* farba textu (voliteľné) */
+            }
+
+        article {
+            border: 1px solid rgb(43, 42, 42);
+
+            padding: 50px;
+            margin: 50px;
+            margin-left: auto;
+            margin-right: auto;
+           
+
+            max-width: 500px;
+        }
+
+
+
+
+        footer img {
+            width: 18rem;
+            border-radius: 50px;
+            border: 2px solid rgb(43, 42, 42);
+           
+           padding: 10px 50px 20px;
+
+        }
+
+
+     
+
+
+    </style>
+</head>
+<body>
+ <article>
+
+
+    
+    <header>
+        <h1>
+            Wikipédia 
+        </h1>
+    </header>
+
+    
+   
+
+
+
+<footer> 
+        <a href="https://www.wikipedia.org/">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/1200px-Wikipedia-logo-v2.svg.png"
+            alt="Na obrazku je známy glóobus z loga Wikipédia.Je zložaný z bielo-sivích puzzle dielikov, ktoré tvoria guĺovitý tvar. Niektore dieliky chýbaju v hornej časti, čo symbollizuje, že wikipeédia je nedokončený projekt, ktorý stále rastie ">
+        </a>
+        
+</footer>
+   
+
+
+    </article>
+
+
+
+ <script>
+  const searchInput = document.getElementById("search");
+
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault(); // ZABRÁNI odoslaniu formulára
+      const query = searchInput.value.trim().toLowerCase();
+      if (query) {
+        window.location.href = query + ".html";
+      }
+    }
+  });
+</script>
+
+
+
+  
+
+
+</body>
+</html>
